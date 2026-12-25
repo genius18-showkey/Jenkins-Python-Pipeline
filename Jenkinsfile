@@ -1,5 +1,7 @@
 pipeline{
-    agent 
+    agent {
+    label 'linux-node'
+    }
     environment{
         VENV_PATH = '.venv'
         PYTHONPATH = '.'
